@@ -13,6 +13,7 @@ dependencies = [
     "scikit-learn",
     "xgboost",
     "matplotlib",
+    "requests>=2.34.2",
 ]
 
 [dependency-groups]
